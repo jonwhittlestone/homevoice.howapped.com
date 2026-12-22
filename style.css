@@ -19,3 +19,7 @@ ul { padding-left: 1.2rem; }
 .intro { display: flex; gap: 2rem; align-items: center; }
 .intro .phone { flex: none; width: 246px; height: auto; }
 @media (max-width: 40rem) { .intro { flex-direction: column; } .intro .phone { width: 220px; } }
+.shots { display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; margin: 1.5rem 0; }
+.shots figure { margin: 0; width: 241px; text-align: center; }
+.shots img { width: 100%; height: auto; }
+.shots figcaption { color: var(--muted); font-size: .95rem; }
